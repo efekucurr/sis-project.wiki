@@ -1,13 +1,16 @@
-# Week 1 Notes
+# Week 1 Notes (25 Nov - 1 Dec): Project Start and Planning
+
+## Planned (from the project brief)
+
+- GitHub and Docker Hub accounts with the school email
+- Development environment: Ubuntu, Docker, C++ compiler, libpqxx
+- Project plan on GitHub Projects, initial README, LICENSE, .gitignore
+- Skeleton for the Bash scripts and the Dockerfile
 
 ## Done
 
-- Read the project brief and planned the work as GitHub issues
-- Installed an Ubuntu Server VM in UTM on the Mac (Apple M3, arm64), Docker and Git inside it
-- Created the repository with `main` and `develop`, a ruleset that requires pull requests, and the project board
-- Opened issues #1 to #8
-- README draft, `.env.example`, `.gitignore`, `db/init.sql` (#1, #2)
+- Read the brief and listed the deliverables, rubric and deadlines
 
-## Next
+## Status
 
-- Bash scripts to start, stop and check the containers
+Most of the planning and setup moved to week 2. See [[Week 2 Notes]].
